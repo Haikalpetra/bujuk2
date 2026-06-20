@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Ziaa Tersayang 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(
+135deg,
+#ffb6d9,
+#ffc8e2,
+#ffd6eb,
+#ffe4f2
+);
+background-size:400% 400%;
+animation:bgMove 10s ease infinite;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+width:95%;
+max-width:900px;
+padding:25px;
+border-radius:30px;
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(15px);
+box-shadow:0 0 40px rgba(255,255,255,.5);
+text-align:center;
+position:relative;
+z-index:10;
+}
+
+.title{
+font-size:2.2rem;
+font-weight:700;
+color:white;
+margin-bottom:20px;
+text-shadow:0 0 15px rgba(255,255,255,.9);
+}
+
+.slider{
+width:100%;
+height:350px;
+overflow:hidden;
+border-radius:25px;
+position:relative;
+box-shadow:0 0 25px rgba(255,255,255,.4);
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+opacity:0;
+transition:1s;
+}
+
+.slide.active{
+opacity:1;
+}
+
+.slide img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.message{
+margin-top:20px;
+color:white;
+font-size:1.15rem;
+line-height:1.8;
+min-height:170px;
+padding:10px;
+text-shadow:0 0 5px rgba(0,0,0,.2);
+}
+
+.btn{
+margin-top:15px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4f8f;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.popup{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:90%;
+max-width:450px;
+padding:25px;
+border-radius:25px;
+background:white;
+text-align:center;
+z-index:999;
+box-shadow:0 0 40px rgba(0,0,0,.2);
+}
+
+.popup h2{
+color:#ff4f8f;
+margin-bottom:10px;
+}
+
+.popup p{
+line-height:1.8;
+color:#555;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px);
+opacity:1;
+}
+100%{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+.cute1,.cute2,.cute3,.cute4{
+position:fixed;
+font-size:55px;
+z-index:1;
+opacity:.9;
+}
+
+.cute1{
+top:20px;
+left:20px;
+animation:float 3s infinite ease-in-out;
+}
+
+.cute2{
+top:20px;
+right:20px;
+animation:float 4s infinite ease-in-out;
+}
+
+.cute3{
+bottom:20px;
+left:20px;
+animation:float 5s infinite ease-in-out;
+}
+
+.cute4{
+bottom:20px;
+right:20px;
+animation:float 3.5s infinite ease-in-out;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+}
+
+@media(max-width:700px){
+
+.title{
+font-size:1.6rem;
+}
+
+.slider{
+height:260px;
+}
+
+.message{
+font-size:1rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- GANTI LINK MUSIK -->
+<audio autoplay loop id="music">
+<source src="https://files.catbox.moe/9q52h4.mp3" type="audio/mpeg">
+</audio>
+
+<div class="cute1">🧸</div>
+<div class="cute2">🎀</div>
+<div class="cute3">🐰</div>
+<div class="cute4">💖</div>
+
+<div class="container">
+
+<div class="title">
+💗 Untuk Ziaa Tersayang 💗
+</div>
+
+<div class="slider">
+
+<!-- GANTI FOTO DI SINI -->
+
+<div class="slide active">
+<img src="https://files.catbox.moe/rw47z3.jpg">
+</div>
+
+<div class="slide">
+<img src="https://files.catbox.moe/lo6ut1.jpg">
+</div>
+
+<div class="slide">
+<img src="https://files.catbox.moe/hxowja.jpg">
+</div>
+
+<div class="slide">
+<img src="https://files.catbox.moe/756ir6.jpg">
+</div>
+
+<div class="slide">
+<img src="https://files.catbox.moe/xycmfc.jpg">
+</div>
+
+</div>
+
+<div class="message" id="typing"></div>
+
+<button class="btn" onclick="showLove()">
+🥺 Maafin Aku Ya Sayang 💖
+</button>
+
+</div>
+
+<div class="popup" id="popup">
+
+<h2>💌 Untuk Kamu</h2>
+
+<p>
+Aku tahu aku bikin kamu kecewa.
+
+Aku tahu mungkin aku salah.
+
+Tapi percayalah...
+
+Aku nggak pernah punya niat buat nyakitin kamu.
+
+Kalau aku bisa mengulang waktu,
+aku bakal memilih untuk tetap menjaga senyum kamu.
+
+Karena senyum kamu adalah hal favorit aku.
+
+🥺💖
+</p>
+
+<br>
+
+<button class="btn" onclick="closeLove()">
+💞 Aku Maafin Kamu 💞
+</button>
+
+</div>
+
+<script>
+
+const text = `
+Hai Cantikku... 🥺💗
+
+Aku tahu kamu lagi ngambek.
+
+Mungkin aku memang bikin kamu kecewa,
+dan aku benar-benar minta maaf.
+
+Aku cuma mau bilang...
+
+Aku sayang banget sama kamu. 💞
+
+Kalau bisa diulang,
+aku bakal pilih kamu lagi,
+hari ini, besok,
+dan setiap hari. 🌷
+
+Jangan lama-lama ngambek yaa...
+
+Karena dunia aku terasa sepi
+kalau kamu diam. 🥹❤️
+`;
+
+let i = 0;
+
+function typing(){
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,40);
+
+}
+
+}
+
+typing();
+
+const slides = document.querySelectorAll(".slide");
+
+let current = 0;
+
+setInterval(()=>{
+
+slides[current].classList.remove("active");
+
+current++;
+
+if(current >= slides.length){
+
+current = 0;
+
+}
+
+slides[current].classList.add("active");
+
+},3000);
+
+function showLove(){
+
+document.getElementById("popup").style.display="block";
+
+}
+
+function closeLove(){
+
+document.getElementById("popup").innerHTML=`
+
+<h2>🥰 Makasih Sayang ❤️</h2>
+
+<p style="margin-top:10px">
+
+Aku janji bakal jadi lebih baik lagi.
+
+Terima kasih karena masih bertahan sampai hari ini.
+
+Aku sayang kamu lebih dari yang bisa aku jelaskan.
+
+💖💖💖
+
+</p>
+
+`;
+
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+const hearts=["💖","💕","💗","💞","❤️"];
+
+heart.innerHTML=hearts[Math.floor(Math.random()*hearts.length)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(Math.random()*3+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},7000);
+
+}
+
+setInterval(createHeart,250);
+
+window.addEventListener("load",()=>{
+
+const music=document.getElementById("music");
+
+music.play().catch(()=>{
+
+document.body.addEventListener("click",()=>{
+
+music.play();
+
+},{once:true});
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
